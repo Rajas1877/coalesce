@@ -1,0 +1,239 @@
+fileVersion: 1
+id: 79500968-de84-4093-87a4-69080ee19b7a
+name: STG_CUSTOMER
+operation:
+  config:
+    insertStrategy: INSERT
+    postSQL: ""
+    preSQL: ""
+    testsEnabled: true
+    truncateBefore: true
+  database: ""
+  deployEnabled: true
+  description: ""
+  isMultisource: false
+  locationName: FIRSTSTORAGE
+  materializationType: view
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 2b72d9af-9fdf-4169-be6e-31d1e2edf6c8
+          stepCounter: 79500968-de84-4093-87a4-69080ee19b7a
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        name: CUSTOMER_ID
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 5151eb6f-5fc1-473c-be2b-96475271d800
+                stepCounter: 40b5bdd6-5c9a-4710-a8f7-698cb0ef5d36
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 88444ee7-d5c3-4d73-bd5c-56a4378f44b3
+          stepCounter: 79500968-de84-4093-87a4-69080ee19b7a
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: FIRST_NAME
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 912a2d01-13c7-4139-bcc2-114a0618f513
+                stepCounter: 40b5bdd6-5c9a-4710-a8f7-698cb0ef5d36
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: e698d42c-d7b8-4092-a676-249abfd0d27b
+          stepCounter: 79500968-de84-4093-87a4-69080ee19b7a
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: LAST_NAME
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: f8df3998-5045-494d-ab6a-1b74d537f939
+                stepCounter: 40b5bdd6-5c9a-4710-a8f7-698cb0ef5d36
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 617c71cd-0726-4899-861a-e178346f99eb
+          stepCounter: 79500968-de84-4093-87a4-69080ee19b7a
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: EMAIL
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: a388af56-a596-4586-ba0d-d1ff505f5387
+                stepCounter: 40b5bdd6-5c9a-4710-a8f7-698cb0ef5d36
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 5e4826bd-9c38-42fd-b43c-c9f67ba0c92e
+          stepCounter: 79500968-de84-4093-87a4-69080ee19b7a
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: PHONE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 59ca9506-1c3d-4df7-bab8-29c1589ad844
+                stepCounter: 40b5bdd6-5c9a-4710-a8f7-698cb0ef5d36
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 6eab11c3-7c1e-4754-9f7e-139d0225cd3e
+          stepCounter: 79500968-de84-4093-87a4-69080ee19b7a
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: ADDRESS
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: f40f238f-1b21-4dbb-a64a-0269986143d5
+                stepCounter: 40b5bdd6-5c9a-4710-a8f7-698cb0ef5d36
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 5435e800-6bf7-400d-b0ee-bacf53e2000e
+          stepCounter: 79500968-de84-4093-87a4-69080ee19b7a
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: CITY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 15e6374a-036e-4ec1-9367-c96c8427796a
+                stepCounter: 40b5bdd6-5c9a-4710-a8f7-698cb0ef5d36
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: c225b3b9-0bd1-4edc-9c49-c2024e4ffbcd
+          stepCounter: 79500968-de84-4093-87a4-69080ee19b7a
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: STATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: f92b141c-d9c6-4781-ab98-c2507839ef29
+                stepCounter: 40b5bdd6-5c9a-4710-a8f7-698cb0ef5d36
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: f503e941-28f5-4d17-8456-169d3a7dd910
+          stepCounter: 79500968-de84-4093-87a4-69080ee19b7a
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: ZIP_CODE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 8dad1fa6-1bd5-478a-804c-53fd33938d37
+                stepCounter: 40b5bdd6-5c9a-4710-a8f7-698cb0ef5d36
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 80589523-ad99-4393-8bdf-a7791f653625
+          stepCounter: 79500968-de84-4093-87a4-69080ee19b7a
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: COUNTRY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 2e9bccb9-d45e-4341-a4d7-39b825785eb5
+                stepCounter: 40b5bdd6-5c9a-4710-a8f7-698cb0ef5d36
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: e46031b8-982e-4051-b0d0-ab7af2759f45
+          stepCounter: 79500968-de84-4093-87a4-69080ee19b7a
+        config: {}
+        dataType: DATE
+        description: ""
+        name: DATE_OF_BIRTH
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: d3a91b1e-9016-4a97-86f2-edf7e70cd102
+                stepCounter: 40b5bdd6-5c9a-4710-a8f7-698cb0ef5d36
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 0fbd5673-19fd-4999-a18f-75d8e895a76f
+          stepCounter: 79500968-de84-4093-87a4-69080ee19b7a
+        config: {}
+        dataType: TIMESTAMP_NTZ(9)
+        description: ""
+        name: CREATED_AT
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 7ead64ac-ae42-4f50-8b20-bb34b2931f7b
+                stepCounter: 40b5bdd6-5c9a-4710-a8f7-698cb0ef5d36
+            transform: ""
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases:
+          CUSTOMER: 40b5bdd6-5c9a-4710-a8f7-698cb0ef5d36
+          ORDERS: 2f52e620-1c65-4bdf-a967-2a496316c216
+        customSQL:
+          customSQL: |-
+            {{ stage('Override Create SQL') }}
+            	CREATE OR REPLACE VIEW {{ ref('FIRSTSTORAGE', 'STG_CUSTOMER')}} AS (
+            		SELECT
+              -- CUSTOMER columns
+              "CUSTOMER"."CUSTOMER_ID",
+              "CUSTOMER"."FIRST_NAME",
+              "CUSTOMER"."LAST_NAME",
+              "CUSTOMER"."EMAIL",
+              "CUSTOMER"."PHONE",
+              "CUSTOMER"."ADDRESS",
+              "CUSTOMER"."CITY",
+              "CUSTOMER"."STATE",
+              "CUSTOMER"."ZIP_CODE",
+              "CUSTOMER"."COUNTRY",
+              "CUSTOMER"."DATE_OF_BIRTH",
+              "CUSTOMER"."CREATED_AT",
+            
+              -- ORDERS columns
+             "ORDERS"."ORDER_DATE",
+              "ORDERS"."ORDER_AMOUNT",
+              "ORDERS"."ORDER_STATUS",
+              "ORDERS"."PAYMENT_METHOD"
+            FROM {{ ref('FIRSTSTORAGE', 'CUSTOMER') }} "CUSTOMER"
+            LEFT JOIN {{ ref('FIRSTSTORAGE', 'ORDERS') }} "ORDERS"
+              ON "CUSTOMER"."CUSTOMER_ID" = "ORDERS"."CUSTOMER_ID"
+              WHERE TRIM(UPPER("CUSTOMER"."COUNTRY")) = 'USA'
+            	)
+        dependencies:
+          - locationName: FIRSTSTORAGE
+            nodeName: CUSTOMER
+        join:
+          joinCondition: |-
+            FROM {{ ref('FIRSTSTORAGE', 'CUSTOMER') }} "CUSTOMER"
+            LEFT JOIN {{ ref('FIRSTSTORAGE', 'ORDERS') }} "ORDERS"
+              ON "CUSTOMER"."CUSTOMER_ID" = "ORDERS"."CUSTOMER_ID"
+        name: STG_CUSTOMER
+        noLinkRefs: []
+  name: STG_CUSTOMER
+  overrideSQL: true
+  schema: ""
+  sqlType: Stage
+  type: sql
+  version: 1
+type: Node
