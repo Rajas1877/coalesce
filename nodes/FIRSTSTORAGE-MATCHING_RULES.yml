@@ -1,0 +1,149 @@
+fileVersion: 1
+id: c1cc8333-10fe-41f9-b732-0f5b3d6ce43c
+name: MATCHING_RULES
+operation:
+  database: ""
+  deployEnabled: true
+  description: ""
+  locationName: FIRSTSTORAGE
+  metadata:
+    columns:
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: f68bff62-7c90-4839-be20-7e48dc3cb635
+          stepCounter: c1cc8333-10fe-41f9-b732-0f5b3d6ce43c
+        config: {}
+        dataType: VARCHAR(16777216)
+        defaultValue: ""
+        description: ""
+        name: TABLE_NAME
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 46f77768-7066-479e-9074-e3229ab46c0d
+          stepCounter: c1cc8333-10fe-41f9-b732-0f5b3d6ce43c
+        config: {}
+        dataType: VARCHAR(16777216)
+        defaultValue: ""
+        description: ""
+        name: COLUMN_NAME
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 1ff6b1ce-0557-440a-b290-d6baa3e6b44b
+          stepCounter: c1cc8333-10fe-41f9-b732-0f5b3d6ce43c
+        config: {}
+        dataType: VARCHAR(16777216)
+        defaultValue: ""
+        description: ""
+        name: MATCH_TYPES
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 612b75d7-964b-4feb-aecf-8407cf817cc9
+          stepCounter: c1cc8333-10fe-41f9-b732-0f5b3d6ce43c
+        config: {}
+        dataType: NUMBER(38,0)
+        defaultValue: ""
+        description: ""
+        name: FUZZY_THRESHOLD
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 3637eec3-2cec-4206-972a-ce55d5bd2d19
+          stepCounter: c1cc8333-10fe-41f9-b732-0f5b3d6ce43c
+        config: {}
+        dataType: VARCHAR(16777216)
+        defaultValue: ""
+        description: ""
+        name: ACTIVE
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 0ec1ea8e-7335-4184-b1c0-cc98b89458cf
+          stepCounter: c1cc8333-10fe-41f9-b732-0f5b3d6ce43c
+        config: {}
+        dataType: VARCHAR(16777216)
+        defaultValue: ""
+        description: ""
+        name: SOURCE_FILTER
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: f5b47eed-0d84-4715-b096-d2c6f226be33
+          stepCounter: c1cc8333-10fe-41f9-b732-0f5b3d6ce43c
+        config: {}
+        dataType: VARCHAR(16777216)
+        defaultValue: ""
+        description: ""
+        name: ISCLEARRESULT
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+  name: MATCHING_RULES
+  schema: ""
+  sqlType: Source
+  type: sourceInput
+  version: 1
+type: Node

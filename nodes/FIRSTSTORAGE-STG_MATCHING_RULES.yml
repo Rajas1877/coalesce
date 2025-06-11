@@ -1,0 +1,137 @@
+fileVersion: 1
+id: d586dee7-9713-4032-87be-d51d248019b2
+name: STG_MATCHING_RULES
+operation:
+  config:
+    insertStrategy: INSERT
+    postSQL: ""
+    preSQL: ""
+    testsEnabled: true
+    truncateBefore: true
+  database: ""
+  deployEnabled: true
+  description: ""
+  isMultisource: false
+  locationName: FIRSTSTORAGE
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 09230b45-19c9-4337-8740-0e72289cd5f9
+          stepCounter: d586dee7-9713-4032-87be-d51d248019b2
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: SOURCEFILTER
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 0ec1ea8e-7335-4184-b1c0-cc98b89458cf
+                stepCounter: c1cc8333-10fe-41f9-b732-0f5b3d6ce43c
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 27ddefbb-e666-4688-9cfa-7cee80b0516f
+          stepCounter: d586dee7-9713-4032-87be-d51d248019b2
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: TABLENAME
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: f68bff62-7c90-4839-be20-7e48dc3cb635
+                stepCounter: c1cc8333-10fe-41f9-b732-0f5b3d6ce43c
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 0ea20320-e858-4842-a0a9-6581685fe2f2
+          stepCounter: d586dee7-9713-4032-87be-d51d248019b2
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: COLUMN_NAME
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 46f77768-7066-479e-9074-e3229ab46c0d
+                stepCounter: c1cc8333-10fe-41f9-b732-0f5b3d6ce43c
+            transform: UPPER("COLUMN_NAME")
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 0bdd8b26-6c83-47bf-b72d-79af1512b986
+          stepCounter: d586dee7-9713-4032-87be-d51d248019b2
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: MATCH_TYPES
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 1ff6b1ce-0557-440a-b290-d6baa3e6b44b
+                stepCounter: c1cc8333-10fe-41f9-b732-0f5b3d6ce43c
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 0e88181c-521e-46ee-a91c-17a514e14794
+          stepCounter: d586dee7-9713-4032-87be-d51d248019b2
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        name: FUZZY_THRESHOLD
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 612b75d7-964b-4feb-aecf-8407cf817cc9
+                stepCounter: c1cc8333-10fe-41f9-b732-0f5b3d6ce43c
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: b5bbc993-da3f-4f39-8e87-02074e4629d0
+          stepCounter: d586dee7-9713-4032-87be-d51d248019b2
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: ACTIVE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 3637eec3-2cec-4206-972a-ce55d5bd2d19
+                stepCounter: c1cc8333-10fe-41f9-b732-0f5b3d6ce43c
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 9626621d-2327-4a1c-9041-a3735669d2af
+          stepCounter: d586dee7-9713-4032-87be-d51d248019b2
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: ISCLEARRESULT
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: f5b47eed-0d84-4715-b096-d2c6f226be33
+                stepCounter: c1cc8333-10fe-41f9-b732-0f5b3d6ce43c
+            transform: ""
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases: {}
+        customSQL:
+          customSQL: ""
+        dependencies:
+          - locationName: FIRSTSTORAGE
+            nodeName: MATCHING_RULES
+        join:
+          joinCondition: FROM {{ ref('FIRSTSTORAGE', 'MATCHING_RULES') }} "MATCHING_RULES"
+        name: STG_MATCHING_RULES
+        noLinkRefs: []
+  name: STG_MATCHING_RULES
+  overrideSQL: false
+  schema: ""
+  sqlType: Stage
+  type: sql
+  version: 1
+type: Node
