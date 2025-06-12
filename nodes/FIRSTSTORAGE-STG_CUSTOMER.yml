@@ -44,7 +44,7 @@ operation:
           - columnReferences:
               - columnCounter: 912a2d01-13c7-4139-bcc2-114a0618f513
                 stepCounter: 40b5bdd6-5c9a-4710-a8f7-698cb0ef5d36
-            transform: ""
+            transform: LOWER("FIRST_NAME")
       - appliedColumnTests: {}
         columnReference:
           columnCounter: e698d42c-d7b8-4092-a676-249abfd0d27b
@@ -198,7 +198,7 @@ operation:
             		SELECT
               -- CUSTOMER columns
               "CUSTOMER"."CUSTOMER_ID",
-              "CUSTOMER"."FIRST_NAME",
+              LOWER("CUSTOMER"."FIRST_NAME")  AS "FIRST_NAME",
               "CUSTOMER"."LAST_NAME",
               "CUSTOMER"."EMAIL",
               "CUSTOMER"."PHONE",
@@ -214,7 +214,10 @@ operation:
              "ORDERS"."ORDER_DATE",
               "ORDERS"."ORDER_AMOUNT",
               "ORDERS"."ORDER_STATUS",
-              "ORDERS"."PAYMENT_METHOD"
+              "ORDERS"."PAYMENT_METHOD",
+                CASE  WHEN "ORDERS"."ORDER_AMOUNT" > 100 THEN 'High'  
+            	    ELSE 'Low'  
+            	  END AS "ORDER_CATEGORY"
             FROM {{ ref('FIRSTSTORAGE', 'CUSTOMER') }} "CUSTOMER"
             LEFT JOIN {{ ref('FIRSTSTORAGE', 'ORDERS') }} "ORDERS"
               ON "CUSTOMER"."CUSTOMER_ID" = "ORDERS"."CUSTOMER_ID"
@@ -223,6 +226,8 @@ operation:
         dependencies:
           - locationName: FIRSTSTORAGE
             nodeName: CUSTOMER
+          - locationName: FIRSTSTORAGE
+            nodeName: ORDERS
         join:
           joinCondition: |-
             FROM {{ ref('FIRSTSTORAGE', 'CUSTOMER') }} "CUSTOMER"
